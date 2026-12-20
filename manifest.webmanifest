@@ -1,0 +1,21 @@
+{
+  "name": "HeartPath 3D｜心臟血管解剖與心導管介入",
+  "short_name": "HeartPath 3D",
+  "description": "心臟血管 3D 解剖 × CAG / PCI / TAVI / AF ablation 互動教學與器械圖鑑（醫學生見習用）",
+  "lang": "zh-Hant",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#05080f",
+  "theme_color": "#0b1220",
+  "categories": ["education", "medical"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
